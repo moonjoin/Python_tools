@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+cherrystudio api/cherry_api_docs.json
+cherrystudio api/proxy_config.json
+cherrystudio api/proxy_usage.db
+cherrystudio api/start_proxy_ui.bat
+Python 脚本管理器/启动Python脚本管理器.bat
+Python 脚本管理器/config.json
